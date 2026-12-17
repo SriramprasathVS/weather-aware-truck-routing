@@ -1,5 +1,13 @@
 # Weather-Aware Truck Routing
 
+## Live Links
+- **Live App (Frontend - Vercel):** https://weather-aware-truck-routing-hazel-nine.vercel.app
+- **API Backend (Django - Render):** https://weather-aware-truck-routing-3xzy.onrender.com
+- **Health Check:** https://weather-aware-truck-routing-3xzy.onrender.com/api/health/
+- **GitHub Repository:** https://github.com/SriramprasathVS/weather-aware-truck-routing
+
+> *Note:* The backend runs on Render's free tier and may take ~1 minute to wake up after 15 minutes of inactivity.
+
 Full-stack web application built with **React (Vite, JavaScript) + Leaflet** and **Django (Django REST Framework)** that compares **3 distinct driving corridors** between any two locations, scores checkpoint-level weather & truck load-weight risks, recommends the safest route, and visualizes a **0–48 hour corridor weather heatmap**.
 
 ## Architecture & Key Decisions
